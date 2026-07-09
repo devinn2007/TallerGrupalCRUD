@@ -21,7 +21,7 @@ public class Principal {
         
         // Ciclo para que el menú siga apareciendo hasta que elijan salir (6)
         do {
-            System.out.println("\n========= SISTEMA =========");
+            System.out.println("\n========= Base =========");
             System.out.println("1. Registrar estudiante");
             System.out.println("2. Listar estudiantes");
             System.out.println("3. Buscar estudiante");
@@ -35,7 +35,7 @@ public class Principal {
 
             switch (opcion) {
                 case 1:
-                    // REGISTRAR: Pedimos datos por teclado
+                    // Pedimos datos por teclado
                     System.out.print("Cedula: "); String ced = scanner.nextLine();
                     System.out.print("Nombres: "); String nom = scanner.nextLine();
                     System.out.print("Apellidos: "); String ape = scanner.nextLine();
@@ -106,7 +106,7 @@ public class Principal {
                     break;
                     
                 case 6:
-                    System.out.println("Saliendo...");
+                    System.out.println("Saliendo");
                     break;
                     
                 default:

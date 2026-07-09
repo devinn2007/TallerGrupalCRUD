@@ -52,7 +52,7 @@ public class EstudianteDAOImpl implements IEstudianteDAO {
             pstmt.setInt(6, e.getSemestre());
             
             pstmt.executeUpdate();
-            System.out.println("¡Estudiante guardado!");
+            System.out.println("Estudiante guardado");
         } catch (SQLException ex) {
             System.out.println("Error al guardar: " + ex.getMessage());
         }
@@ -120,7 +120,7 @@ public class EstudianteDAOImpl implements IEstudianteDAO {
             pstmt.setInt(7, e.getId()); // El último ? es el ID para saber a quién actualizar
             
             pstmt.executeUpdate();
-            System.out.println("¡Estudiante actualizado!");
+            System.out.println("Estudiante actualizado");
         } catch (SQLException ex) {
             System.out.println("Error al editar: " + ex.getMessage());
         }
@@ -134,7 +134,7 @@ public class EstudianteDAOImpl implements IEstudianteDAO {
             
             pstmt.setInt(1, id); // Le decimos qué ID borrar
             pstmt.executeUpdate();
-            System.out.println("¡Estudiante eliminado!");
+            System.out.println("Estudiante eliminado");
         } catch (SQLException ex) {
             System.out.println("Error al borrar: " + ex.getMessage());
         }
